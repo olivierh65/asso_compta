@@ -1,0 +1,20 @@
+# Menu items for Compta module
+asso_compta.main:
+  title: 'Comptabilité'
+  description: 'Gestion de la comptabilité associative'
+  route_name: asso_compta.operation.list
+  parent: system.admin_content
+  weight: 25
+
+asso_compta.operations:
+  title: 'Opérations'
+  route_name: asso_compta.operation.list
+  parent: asso_compta.main
+  weight: 0
+
+asso_compta.add_operation:
+  title: 'Ajouter une opération'
+  route_name: asso_compta.operation.add
+  parent: asso_compta.main
+  weight: 1
+

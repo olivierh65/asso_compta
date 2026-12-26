@@ -1,0 +1,35 @@
+# Routes pour les opérations comptables
+asso_compta.operation.add:
+  path: '/compta/operation/add'
+  defaults:
+    _form: '\Drupal\asso_compta\Form\OperationForm'
+    _title: 'Ajouter une opération'
+  requirements:
+    _permission: 'enter compta operations+administer compta'
+
+asso_compta.operation.edit:
+  path: '/compta/operation/{operation}/edit'
+  defaults:
+    _form: '\Drupal\asso_compta\Form\OperationForm'
+    _title: 'Modifier une opération'
+  requirements:
+    _permission: 'enter compta operations+administer compta'
+    operation: \d+
+
+asso_compta.operation.delete:
+  path: '/compta/operation/{operation}/delete'
+  defaults:
+    _form: '\Drupal\asso_compta\Form\OperationDeleteForm'
+    _title: 'Supprimer une opération'
+  requirements:
+    _permission: 'administer compta'
+    operation: \d+
+
+# Route pour la liste des opérations
+asso_compta.operation.list:
+  path: '/compta/operations'
+  defaults:
+    _controller: '\Drupal\asso_compta\Controller\ComptaController::listOperations'
+  requirements:
+    _permission: 'enter compta operations+administer compta'
+

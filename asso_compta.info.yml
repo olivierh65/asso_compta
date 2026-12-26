@@ -1,0 +1,10 @@
+name: 'Comptabilité Associative'
+type: module
+description: 'Gestion de la comptabilité, postes, catégories et opérations ventilées.'
+core_version_requirement: ^10
+package: Custom
+dependencies:
+  - drupal:taxonomy
+  - drupal:views
+  - drupal:menu_ui
+

@@ -1,0 +1,8 @@
+langcode: fr
+status: true
+dependencies: {  }
+name: Comptes
+vid: comptes
+description: 'Comptes bancaires et caisses'
+weight: 0
+

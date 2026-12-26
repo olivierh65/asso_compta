@@ -1,0 +1,13 @@
+administer compta:
+  title: 'Administrer la comptabilité'
+  description: 'Gérer les comptes, catégories et toutes les opérations.'
+  restrict access: true
+enter compta operations:
+  title: 'Saisir des opérations comptables'
+  description: 'Permet de saisir et modifier ses propres opérations.'
+delete compta operations:
+  title: 'Supprimer des opérations comptables'
+  description: 'Permet de supprimer des opérations comptables.'
+  restrict access: true
+
+
